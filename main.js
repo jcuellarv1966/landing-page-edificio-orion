@@ -14,30 +14,42 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, observerOptions);
 
-  // Observe elements with animation classes
-  const animatedElements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right');
-  animatedElements.forEach(el => observer.observe(el));
+  // Add fade-in class to all animatable elements
+  const animateSelectors = [
+    '.fade-in',
+    '.slide-in-left',
+    '.slide-in-right',
+    '.gallery-item',
+    '.ficha-table tbody tr',
+    '.advantage-card',
+    '.ficha-card',
+    '.section-header',
+    '.ficha-location',
+    '.ficha-value',
+    '.ficha-table-wrapper',
+    '.ficha-advantages',
+    '.ficha-grid',
+    '.ficha-table'
+  ];
 
-  // Gallery items: reveal with stagger
-  const galleryItems = document.querySelectorAll('.gallery-item');
-  galleryItems.forEach((el, i) => {
-    el.classList.add('fade-in');
-    el.style.transitionDelay = `${(i % 4) * 70}ms`;
-    const clearDelay = () => {
-      el.style.transitionDelay = '';
-    };
-    el.addEventListener('transitionend', () => {
-      clearDelay();
-      el.removeEventListener('transitionend', clearDelay);
+  // Add fade-in class and observe all
+  animateSelectors.forEach(selector => {
+    document.querySelectorAll(selector).forEach((el, i) => {
+      if (!el.classList.contains('fade-in') && !el.classList.contains('slide-in-left') && !el.classList.contains('slide-in-right')) {
+        el.classList.add('fade-in');
+      }
+      observer.observe(el);
     });
-    observer.observe(el);
   });
+
+  // Gallery items: reveal with stagger (CSS handles delays)
+  document.querySelectorAll('.gallery-item').forEach(el => observer.observe(el));
 
   // Navbar scroll effect
   const navbar = document.getElementById('navbar');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-      navbar.style.background = 'rgba(8, 28, 51, 0.85)'; // Darker bg on scroll
+      navbar.style.background = 'rgba(8, 28, 51, 0.85)';
       navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.5)';
     } else {
       navbar.style.background = 'rgba(10, 37, 64, 0.6)';
@@ -103,7 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
   if(form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      // Placeholder logic for form submission
       const name = document.getElementById('name').value;
       alert(`¡Gracias ${name}! Hemos recibido tu solicitud de información. Nos contactaremos contigo pronto.`);
       form.reset();

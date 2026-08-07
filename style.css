@@ -835,22 +835,92 @@ footer {
   background: rgba(251, 191, 36, 0.06);
 }
 
-/* Animations & Responsive */
-section[id] {
-  scroll-margin-top: 5rem;
+/* Animaciones & Transiciones */
+.fade-in,
+.slide-in-left,
+.slide-in-right {
+  opacity: 0;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
 }
 
-#contact {
-  scroll-margin-top: 0.5rem;
+.fade-in {
+  transform: translateY(30px) scale(0.97);
 }
 
-.fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
-.slide-in-left { opacity: 0; transform: translateX(-30px); transition: all 0.6s ease; }
-.slide-in-right { opacity: 0; transform: translateX(30px); transition: all 0.6s ease; }
-.visible { opacity: 1; transform: translate(0); }
+.slide-in-left {
+  transform: translateX(-50px) scale(0.97);
+}
 
-.gallery-item.fade-in { opacity: 0; transform: translateY(24px); }
-.gallery-item.fade-in.visible { opacity: 1; transform: translate(0); }
+.slide-in-right {
+  transform: translateX(50px) scale(0.97);
+}
+
+.visible {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+/* Gallery items - stagger animation */
+.gallery-item.fade-in { opacity: 0; transform: translateY(30px) scale(0.95); }
+.gallery-item.fade-in.visible { opacity: 1; transform: translate(0) scale(1); }
+
+/* Stagger delays for gallery items */
+.gallery-grid .gallery-item:nth-child(1).fade-in { transition-delay: 0ms; }
+.gallery-grid .gallery-item:nth-child(2).fade-in { transition-delay: 80ms; }
+.gallery-grid .gallery-item:nth-child(3).fade-in { transition-delay: 160ms; }
+.gallery-grid .gallery-item:nth-child(4).fade-in { transition-delay: 240ms; }
+.gallery-grid .gallery-item:nth-child(5).fade-in { transition-delay: 320ms; }
+.gallery-grid .gallery-item:nth-child(6).fade-in { transition-delay: 400ms; }
+.gallery-grid .gallery-item:nth-child(7).fade-in { transition-delay: 480ms; }
+.gallery-grid .gallery-item:nth-child(8).fade-in { transition-delay: 560ms; }
+.gallery-grid .gallery-item:nth-child(9).fade-in { transition-delay: 640ms; }
+.gallery-grid .gallery-item:nth-child(10).fade-in { transition-delay: 720ms; }
+.gallery-grid .gallery-item:nth-child(11).fade-in { transition-delay: 800ms; }
+.gallery-grid .gallery-item:nth-child(12).fade-in { transition-delay: 880ms; }
+
+/* Ficha Técnica table rows - stagger */
+.ficha-table tbody tr.fade-in { opacity: 0; transform: translateY(20px); }
+.ficha-table tbody tr.fade-in.visible { opacity: 1; transform: translate(0); }
+.ficha-table tbody tr:nth-child(1).fade-in { transition-delay: 0ms; }
+.ficha-table tbody tr:nth-child(2).fade-in { transition-delay: 60ms; }
+.ficha-table tbody tr:nth-child(3).fade-in { transition-delay: 120ms; }
+.ficha-table tbody tr:nth-child(4).fade-in { transition-delay: 180ms; }
+.ficha-table tbody tr:nth-child(5).fade-in { transition-delay: 240ms; }
+.ficha-table tbody tr:nth-child(6).fade-in { transition-delay: 300ms; }
+.ficha-table tbody tr:nth-child(7).fade-in { transition-delay: 360ms; }
+
+/* Advantage cards stagger */
+.advantages-grid .advantage-card.fade-in { opacity: 0; transform: translateY(20px) scale(0.97); }
+.advantages-grid .advantage-card.fade-in.visible { opacity: 1; transform: translate(0) scale(1); }
+.advantages-grid .advantage-card:nth-child(1).fade-in { transition-delay: 0ms; }
+.advantages-grid .advantage-card:nth-child(2).fade-in { transition-delay: 100ms; }
+.advantages-grid .advantage-card:nth-child(3).fade-in { transition-delay: 200ms; }
+
+/* Cards grid stagger */
+.ficha-grid .ficha-card.fade-in { opacity: 0; transform: translateY(20px) scale(0.97); }
+.ficha-grid .ficha-card.fade-in.visible { opacity: 1; transform: translate(0) scale(1); }
+.ficha-grid .ficha-card:nth-child(1).fade-in { transition-delay: 0ms; }
+.ficha-grid .ficha-card:nth-child(2).fade-in { transition-delay: 80ms; }
+.ficha-grid .ficha-card:nth-child(3).fade-in { transition-delay: 160ms; }
+.ficha-grid .ficha-card:nth-child(4).fade-in { transition-delay: 240ms; }
+.ficha-grid .ficha-card:nth-child(5).fade-in { transition-delay: 320ms; }
+.ficha-grid .ficha-card:nth-child(5).fade-in { transition-delay: 400ms; }
+.ficha-grid .ficha-card:nth-child(6).fade-in { transition-delay: 480ms; }
+.ficha-grid .ficha-card:nth-child(6).fade-in { transition-delay: 560ms; }
+
+/* Section headers stagger */
+.section-header.fade-in { opacity: 0; transform: translateY(20px); }
+.section-header.fade-in.visible { opacity: 1; transform: translate(0); }
+
+/* Location card */
+.ficha-location.fade-in { opacity: 0; transform: translateY(30px); }
+.ficha-location.fade-in.visible { opacity: 1; transform: translate(0); }
+
+/* Value card */
+.ficha-value.fade-in { opacity: 0; transform: translateY(20px); }
+.ficha-value.fade-in.visible { opacity: 1; transform: translate(0); }
 
 @media (max-width: 768px) {
   h1 { font-size: 2.4rem; }
