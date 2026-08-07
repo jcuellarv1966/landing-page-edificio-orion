@@ -607,29 +607,85 @@ footer {
   margin-bottom: 0.5rem;
 }
 
-.ficha-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
+
+/* Tabla Ficha Técnica (estilo PDF) */
+.ficha-table-wrapper {
+  overflow-x: auto;
   margin-bottom: 3rem;
+  border-radius: 16px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
 }
 
-.ficha-card {
-  padding: 2rem;
+.ficha-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
 }
 
-.ficha-card h4 {
-  font-size: 1.25rem;
+.ficha-table thead {
+  background: linear-gradient(90deg, var(--primary-color), #0d2f5c);
+}
+
+.ficha-table th {
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  font-weight: 700;
+  font-family: var(--font-heading);
   color: var(--accent-color);
-  margin-bottom: 0.75rem;
+  border-bottom: 2px solid var(--accent-color);
+  font-size: 1.125rem;
 }
 
-.ficha-card p {
-  color: var(--text-muted);
-  margin-bottom: 0;
+.ficha-table th[scope="col"]:first-child {
+  width: 30%;
+}
+
+.ficha-table th[scope="col"]:last-child {
+  width: 70%;
+}
+
+.ficha-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.2s ease;
+}
+
+.ficha-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.ficha-table tbody tr:hover {
+  background: rgba(251, 191, 36, 0.04);
+}
+
+.ficha-table th[scope="row"] {
+  padding: 1.25rem 1.5rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  color: var(--text-light);
   font-size: 1rem;
+  vertical-align: top;
 }
 
+.ficha-table td {
+  padding: 1.25rem 1.5rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1rem;
+  vertical-align: top;
+}
+
+.ficha-table tbody tr:first-child th[scope="row"],
+.ficha-table tbody tr:first-child td {
+  padding-top: 1.5rem;
+}
+
+.ficha-table tbody tr:last-child th[scope="row"],
+.ficha-table tbody tr:last-child td {
+  padding-bottom: 1.5rem;
+}
 .ficha-value {
   text-align: center;
   padding: 2.5rem;
