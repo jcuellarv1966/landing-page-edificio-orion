@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Alquiler de Edificio Orión. Espacios corporativos premium, edificio completo o locales independientes.">
+    <meta name="theme-color" content="#020617">
+    <title>Edificio Orión | Espacios Premium</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Edificio Orión | Espacios Premium" />
+    <meta property="og:description" content="Alquiler de edificio completo o locales independientes. Espacios corporativos premium en Nuevo Chimbote." />
+    <meta property="og:image" content="/images/edificio.jpg" />
+    <meta property="og:locale" content="es_PE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Edificio Orión | Espacios Premium" />
+    <meta name="twitter:description" content="Alquiler de edificio completo o locales independientes. Espacios corporativos premium en Nuevo Chimbote." />
+    <meta name="twitter:image" content="/images/edificio.jpg" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "Edificio Orión",
+      "description": "Alquiler de edificio completo o locales independientes en Nuevo Chimbote.",
+      "image": "/images/edificio.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Urb. Buenos Aires Mz D' Lote 50",
+        "addressLocality": "Nuevo Chimbote",
+        "addressRegion": "Ancash",
+        "addressCountry": "PE"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PEN",
+        "price": "5000",
+        "description": "Locales independientes"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav id="navbar" class="glass-nav">
+      <div class="nav-container">
+        <a href="#" class="logo">Edificio<span>Orión</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">Acerca de</a></li>
+          <li><a href="#spaces">Espacios</a></li>
+          <li><a href="#gallery">Galería</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary btn-sm">Contactar</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-text glass-card fade-in">
+          <h1>Eleva el nivel de tu <span>Empresa</span></h1>
+          <p>Alquiler de edificio completo o locales independientes. Espacios modernos, iluminados y diseñados para el éxito corporativo.</p>
+          <div class="hero-actions">
+            <a href="#spaces" class="btn-primary">Ver Opciones</a>
+            <a href="#contact" class="btn-secondary">Agendar Visita</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text slide-in-left">
+          <h2>Diseño y Exclusividad</h2>
+          <p>El Edificio Orión ofrece instalaciones de primer nivel, ideales para empresas que buscan proyectar una imagen profesional y moderna. Con acabados de alta calidad y divisiones de vidrio templado, cada espacio está pensado para maximizar la productividad y el confort.</p>
+          <ul class="features-list">
+            <li><span class="icon">📏</span> 147 m² de Área por Nivel</li>
+            <li><span class="icon">🏢</span> Flexibilidad (Edificio o Locales)</li>
+            <li><span class="icon">📍</span> Urb. Buenos Aires, Nuevo Chimbote</li>
+          </ul>
+        </div>
+        <div class="about-image slide-in-right">
+          <div class="image-wrapper">
+             <img src="/images/hero.jpg" alt="Interior Edificio Orión" class="about-img" width="1200" height="1600" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spaces Section -->
+    <section id="spaces" class="section bg-light">
+      <div class="container">
+        <div class="section-header text-center fade-in">
+          <h2>Opciones de Alquiler</h2>
+          <p>Explora los espacios de cada nivel.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="nivel2" role="tab" aria-selected="true">Segundo Nivel</button>
+          <button class="tab-btn" data-tab="nivel3" role="tab" aria-selected="false">Tercer Nivel</button>
+          <button class="tab-btn" data-tab="nivel4" role="tab" aria-selected="false">Cuarto Nivel</button>
+        </div>
+        <div class="tab-panel active" id="tab-nivel2" role="tabpanel">
+          <div class="gallery-grid">
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-01.jpg" alt="Mamparas de vidrio templado" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Mamparas de vidrio templado</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-02.jpeg" alt="Ventanales panorámicos con luz natural" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Ventanales panorámicos con luz natural</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-03.png" alt="Amplios espacios luminosos" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Amplios espacios luminosos</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-04.jpeg" alt="Divisiones modulares transparentes" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Divisiones modulares transparentes</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-05.jpeg" alt="Perfilería de aluminio negro" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Perfilería de aluminio negro</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-06.jpeg" alt="Acabados de calidad" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Acabados de calidad y cerámico de alta resistencia</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-07.png" alt="Diseño ejecutivo moderno y profesional" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Diseño ejecutivo moderno y profesional</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-08.jpeg" alt="Oficinas con distribución amplia" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Oficinas con distribución amplia</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-09.jpeg" alt="Ambientes interiores acondicionados" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Ambientes interiores acondicionados</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-10.jpg" alt="Espacios colaborativos integrados" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Espacios colaborativos integrados</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-11.jpg" alt="Luz natural constante de piso a techo" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Luz natural constante de piso a techo</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel2-12.jpg" alt="Listo para operar" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Listo para operar</figcaption></figure>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-nivel3" role="tabpanel">
+          <div class="gallery-grid">
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-01.jpg" alt="Salón de eventos panorámico" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Salón de eventos panorámico</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-02.jpg" alt="Oficinas corporativas e institucionales" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Oficinas corporativas e institucionales</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-03.jpg" alt="Ventanales orientados a la vía principal" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Ventanales orientados a la vía principal</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-04.jpg" alt="Aulas u oficinas divididas herméticamente" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Aulas u oficinas divididas herméticamente</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-05.jpg" alt="Carpintería de aluminio negro" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Carpintería de aluminio negro</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-06.jpg" alt="Amplios pasillos de circulación" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Amplios pasillos de circulación</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-07.jpg" alt="Espacios para cableado estructurado y red" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Cableado estructurado y puntos de red</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-08.jpg" alt="Mamparas modulares ejecutivas" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Mamparas modulares ejecutivas</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-09.jpeg" alt="Acabados de primera" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Acabados de primera calidad</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel3-10.jpeg" alt="Visibilidad comercial e imagen de marca" class="gallery-placeholder" width="1200" height="1599" loading="lazy"><figcaption class="gallery-caption">Visibilidad comercial e imagen de marca</figcaption></figure>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-nivel4" role="tabpanel">
+          <div class="gallery-grid">
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-01.jpg" alt="Ambientes interiores luminosos" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Ambientes interiores luminosos</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-02.jpg" alt="Distribución eficiente de oficinas" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Distribución eficiente de oficinas</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-03.jpg" alt="Ventanales panorámicos" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Ventanales panorámicos</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-04.jpg" alt="Acabados de cerámico de alta resistencia" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Cerámico de alta resistencia</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-05.jpg" alt="Mamparas de vidrio templado" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Mamparas de vidrio templado</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-06.jpg" alt="Espacios amplios y listos para uso" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Espacios amplios y listos para uso</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-07.jpg" alt="Diseño con aislamiento acústico" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Aislamiento acústico e independencia</figcaption></figure>
+            <figure class="gallery-item glass-card"><img src="/images/nivel4-08.jpg" alt="Zonas privadas y exclusivas" class="gallery-placeholder" width="1200" height="1600" loading="lazy"><figcaption class="gallery-caption">Zonas privadas y exclusivas</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header text-center fade-in">
+          <h2>Galería de Interiores</h2>
+          <p>Explora los espacios iluminados y modernos.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item glass-card"><img src="/images/gal1.jpg" alt="Interior Oficina 1" class="gallery-placeholder" width="1200" height="1599" loading="lazy"></div>
+          <div class="gallery-item glass-card"><img src="/images/gal2.jpg" alt="Interior Oficina 2" class="gallery-placeholder" width="1200" height="1600" loading="lazy"></div>
+          <div class="gallery-item glass-card"><img src="/images/gal3.jpg" alt="Interior Oficina 3" class="gallery-placeholder" width="1200" height="1600" loading="lazy"></div>
+          <div class="gallery-item glass-card"><img src="/images/gal4.jpg" alt="Interior Oficina 4" class="gallery-placeholder" width="1200" height="1600" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info fade-in">
+          <h2>¿Listo para dar el siguiente paso?</h2>
+          <p>Contáctanos hoy mismo para agendar una visita o recibir más información sobre precios y condiciones.</p>
+          <div class="contact-details">
+            <p class="address-line"><strong>📍 Dirección:</strong> Urb. Buenos Aires Mz D' Lote 50, Nuevo Chimbote, Ancash</p>
+            <p><strong>📞 Teléfono:</strong> <a href="tel:+51961862207">+51 961 862 207</a></p>
+            <p><strong>✉️ Email:</strong> <a href="mailto:alquileres@edificio-orion.com">alquileres@edificio-orion.com</a></p>
+          </div>
+        </div>
+        <div class="contact-form glass-card slide-in-right">
+          <form id="interestForm">
+            <div class="form-group">
+              <label for="name">Nombre Completo</label>
+              <input type="text" id="name" required placeholder="Tu nombre">
+            </div>
+            <div class="form-group">
+              <label for="email">Correo Electrónico</label>
+              <input type="email" id="email" required placeholder="tu@empresa.com">
+            </div>
+            <div class="form-group">
+              <label for="interest">Me interesa:</label>
+              <select id="interest">
+                <option value="edificio">Edificio Completo</option>
+                <option value="locales">Locales Independientes</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary w-full">Enviar Solicitud</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <p>&copy; 2026 Edificio Orión. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
