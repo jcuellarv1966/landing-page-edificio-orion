@@ -533,6 +533,168 @@ footer {
   text-align: center;
 }
 
+/* Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.contact-details {
+  margin-top: 2rem;
+}
+
+.contact-details p {
+  margin-bottom: 0.5rem;
+}
+
+.address-line {
+  white-space: nowrap;
+}
+
+.contact-details a {
+  color: var(--accent-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+  color: var(--secondary-color);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: rgba(8, 28, 51, 0.8);
+  color: var(--text-light);
+  font-family: var(--font-body);
+}
+
+.form-group input:focus, .form-group select:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+}
+
+/* Ficha Técnica */
+.ficha-location {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+}
+
+.ficha-location h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+}
+
+.location-text {
+  color: var(--text-light);
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.ficha-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.ficha-card {
+  padding: 2rem;
+}
+
+.ficha-card h4 {
+  font-size: 1.25rem;
+  color: var(--accent-color);
+  margin-bottom: 0.75rem;
+}
+
+.ficha-card p {
+  color: var(--text-muted);
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+.ficha-value {
+  text-align: center;
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.ficha-value h3 {
+  font-size: 1.75rem;
+  color: var(--accent-color);
+  margin-bottom: 1.5rem;
+}
+
+.ficha-value p {
+  color: var(--text-light);
+  font-size: 1.125rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ficha-advantages {
+  margin-top: 2rem;
+}
+
+.ficha-advantages h3 {
+  text-align: center;
+  font-size: 1.75rem;
+  color: var(--accent-color);
+  margin-bottom: 2rem;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.advantage-card {
+  padding: 2rem;
+}
+
+.advantage-card h4 {
+  font-size: 1.25rem;
+  color: var(--accent-color);
+  margin-bottom: 0.75rem;
+}
+
+.advantage-card p {
+  color: var(--text-muted);
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+
+/* Ficha Técnica móvil */
+.ficha-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+.ficha-card { padding: 1.5rem; }
+.ficha-card h4 { font-size: 1.1rem; }
+.ficha-card p { font-size: 0.95rem; }
+.ficha-value { padding: 1.75rem 1.25rem; }
+.ficha-value h3 { font-size: 1.4rem; }
+.ficha-value p { font-size: 1rem; }
+.advantages-grid { grid-template-columns: 1fr; }
+.advantage-card { padding: 1.5rem; }
+.advantage-card h4 { font-size: 1.1rem; }
+.advantage-card p { font-size: 0.95rem; }
+
 /* Animations & Responsive */
 section[id] {
   scroll-margin-top: 5rem;
@@ -585,6 +747,11 @@ section[id] {
   }
   .nav-links a:last-child { border-bottom: none; }
   .nav-links.open { display: flex; }
+
+  /* Ficha Técnica tablet */
+  .ficha-grid { grid-template-columns: 1fr 1fr; }
+  .advantages-grid { grid-template-columns: 1fr 1fr; }
+  .ficha-value { padding: 2rem; }
 }
 
 /* Phones */
