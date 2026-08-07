@@ -622,6 +622,7 @@ footer {
 .ficha-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: fixed;
   font-family: var(--font-body);
 }
 
@@ -667,6 +668,7 @@ footer {
   color: var(--text-light);
   font-size: 1rem;
   vertical-align: top;
+  width: 30%;
 }
 
 .ficha-table td {
@@ -675,6 +677,7 @@ footer {
   line-height: 1.7;
   font-size: 1rem;
   vertical-align: top;
+  width: 70%;
 }
 
 .ficha-table tbody tr:first-child th[scope="row"],
