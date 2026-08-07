@@ -1007,4 +1007,6 @@ section[id] {
     line-height: 1.6;
     color: var(--text-light);
   }
+
+  .advantages-grid { grid-template-columns: 1fr; }
 }
