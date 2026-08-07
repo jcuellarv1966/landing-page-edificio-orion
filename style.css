@@ -256,9 +256,9 @@ p {
 
 .hero-text {
   max-width: 600px;
-  background: rgba(13, 37, 66, 0.2);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  background: rgba(13, 37, 66, 0.08);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
 }
 
 .hero-text p {
