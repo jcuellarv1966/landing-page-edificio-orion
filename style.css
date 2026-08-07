@@ -588,6 +588,26 @@ footer {
   border-color: var(--secondary-color);
 }
 
+.form-group input:focus, .form-group select:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+}
+
+/* Mapa de Ubicación */
+.map-wrapper {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+}
+
+.map-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 450px;
+  border: none;
+}
+
 /* Ficha Técnica */
 .ficha-location {
   text-align: center;
@@ -982,7 +1002,9 @@ footer {
   .nav-links { padding: 0.25rem 1.25rem 1rem; }
   .nav-links a { padding: 0.8rem 0; }
 
-  /* Hero */
+  /* Mapa */
+  .map-wrapper iframe { height: 350px; width: 100% !important; }
+  .map-wrapper { margin: 0 -1.25rem; border-radius: 0; border: none; }
   .hero {
     min-height: 100svh;
     padding-top: calc(4.5rem + env(safe-area-inset-top));
